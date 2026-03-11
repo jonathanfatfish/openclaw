@@ -1,6 +1,6 @@
 ---
 name: daily-robotics-news-publisher
-description: Publish OpenClaw-generated daily robotics digests (Markdown) into a Jekyll/Chirpy GitHub Pages repository as two posts (CN/EN), with correct front matter, same-day versioning (_v2/_v3), and optional git author config + commit + push. Use when you need to automate posting daily robotics research/market summaries to a website repo (e.g., yiichu03.github.io) and keep an index page showing Latest (CN)/(EN).
+description: Publish OpenClaw-generated daily robotics digests (Markdown) into a Jekyll/Chirpy GitHub Pages repository as two posts (CN/EN), with correct front matter, same-day versioning (_v2/_v3), and optional git author config + commit + push. Use when you need to automate posting daily robotics research/market summaries to a website repo (e.g., jonathanfatfish.github.io) and keep an index page showing Latest (CN)/(EN).
 ---
 
 # Daily Robotics News Publisher
@@ -22,7 +22,7 @@ description: Publish OpenClaw-generated daily robotics digests (Markdown) into a
 ### B) Publish-only (files already generated)
 
 1. Ensure the target website repo exists locally and is a git repo.
-   - Typical path: `~/prog/OpenClaw/yiichu03.github.io/`
+   - Typical path: `~/prog/OpenClaw/jonathanfatfish.github.io/`
    - Must have working git auth (SSH recommended).
 
 2. Ensure the source digest files exist (CN + EN).
@@ -46,14 +46,13 @@ scripts/publish_after_generation.sh 2026-03-04
 # Direct publisher (manual overrides)
 scripts/publish_daily_robotics_news.sh \
   --date 2026-03-04 \
-  --repo ~/prog/OpenClaw/yiichu03.github.io \
-  --git-name yiichu03 \
-  --git-email yiichu03@gmail.com
+  --repo ~/prog/OpenClaw/jonathanfatfish.github.io \
+  --git-name jonathanfatfish
 
 # Publish a specific date without pushing (local check)
 scripts/publish_daily_robotics_news.sh \
   --date 2026-03-04 \
-  --repo ~/prog/OpenClaw/yiichu03.github.io \
+  --repo ~/prog/OpenClaw/jonathanfatfish.github.io \
   --no-push
 ```
 

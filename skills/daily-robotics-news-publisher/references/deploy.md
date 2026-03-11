@@ -3,14 +3,14 @@
 This doc explains how to run the **Daily Robotics News** pipeline on another computer:
 
 - **Generate** daily digest (CN/EN) via an OpenClaw cron job (isolated agent session)
-- **Publish** the generated markdown files to a Chirpy/Jekyll website repo (`yiichu03.github.io`) via git commit+push
+- **Publish** the generated markdown files to a Chirpy/Jekyll website repo (`jonathanfatfish.github.io`) via git commit+push
 
 ## 0) Prereqs
 
 - OpenClaw installed and Gateway running
 - Git + SSH configured for GitHub
 - The website repo is cloned locally at:
-  - `~/prog/OpenClaw/yiichu03.github.io/`
+  - `~/prog/OpenClaw/jonathanfatfish.github.io/`
 
 ## 1) Clone your OpenClaw fork (includes the skill)
 
@@ -29,7 +29,7 @@ git checkout feature/daily-robotics-news-publisher
 ```bash
 cd ~/prog/OpenClaw
 
-git clone git@github.com:yiichu03/yiichu03.github.io.git
+git clone git@github.com:jonathanfatfish/jonathanfatfish.github.io.git
 ```
 
 ## 3) Configure git identity (repo-local)
@@ -37,7 +37,7 @@ git clone git@github.com:yiichu03/yiichu03.github.io.git
 Website repo:
 
 ```bash
-cd ~/prog/OpenClaw/yiichu03.github.io
+cd ~/prog/OpenClaw/jonathanfatfish.github.io
 
 git config --local user.name "yiichu03"
 git config --local user.email "yiichu03@gmail.com"
@@ -74,7 +74,7 @@ Create a disabled job first (edit the schedule/timezone as you like):
 ```bash
 openclaw cron add \
   --name daily-robotics-news-generate-and-publish \
-  --description "Generate daily robotics digest (CN/EN) then publish to yiichu03.github.io" \
+  --description "Generate daily robotics digest (CN/EN) then publish to jonathanfatfish.github.io" \
   --agent main \
   --session isolated \
   --cron "0 0 1 * * *" \

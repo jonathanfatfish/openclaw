@@ -8,7 +8,7 @@ usage() {
   cat <<'EOF'
 Usage:
   publish_daily_robotics_news.sh [--date YYYY-MM-DD]
-                              [--repo /path/to/yiichu03.github.io]
+                              [--repo /path/to/jonathanfatfish.github.io]
                               [--cn-src /path/to/robotics_digest_YYYY-MM-DD.md]
                               [--en-src /path/to/robotics_digest_YYYY-MM-DD.md]
                               [--git-name NAME] [--git-email EMAIL]
@@ -16,7 +16,7 @@ Usage:
 
 Defaults:
   --date     : today (local)
-  --repo     : ~/prog/OpenClaw/yiichu03.github.io
+  --repo     : ~/prog/OpenClaw/jonathanfatfish.github.io
   --cn-src   : ~/prog/OpenClaw/docs/Chinese/robotics_digest_DATE.md
   --en-src   : ~/prog/OpenClaw/docs/English/robotics_digest_DATE.md
   --git-name : (unchanged)
@@ -35,7 +35,7 @@ EOF
 }
 
 DATE=""
-REPO="$HOME/prog/OpenClaw/yiichu03.github.io"
+REPO="$HOME/prog/OpenClaw/jonathanfatfish.github.io"
 CN_SRC=""
 EN_SRC=""
 GIT_NAME=""

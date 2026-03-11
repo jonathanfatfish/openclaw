@@ -5,9 +5,9 @@ set -euo pipefail
 # Intended for cron chaining: run generator first, then this script.
 
 DATE="${1:-$(date +%F)}"
-REPO="$HOME/prog/OpenClaw/yiichu03.github.io"
-GIT_NAME="yiichu03"
-GIT_EMAIL="yiichu03@gmail.com"
+REPO="$HOME/prog/OpenClaw/jonathanfatfish.github.io"
+GIT_NAME="jonathanfatfish"
+GIT_EMAIL=""
 
 CN_SRC="$HOME/prog/OpenClaw/docs/Chinese/robotics_digest_${DATE}.md"
 EN_SRC="$HOME/prog/OpenClaw/docs/English/robotics_digest_${DATE}.md"
